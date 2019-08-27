@@ -7,5 +7,8 @@
   * [Fluff 核心](https://github.com/constanze-standard/fluff/wiki/Fluff-的核心)
   * [调用器 (Invoker)](https://github.com/constanze-standard/fluff/wiki/调用器-(Invoker))
   * [路由](https://github.com/constanze-standard/fluff/wiki/路由)
-* 应用扩展
   * [中间件](https://github.com/constanze-standard/fluff/wiki/中间件)
+  * [过滤器](https://github.com/constanze-standard/fluff/wiki/过滤器)
+* 杂项
+  * [系统设置](https://github.com/constanze-standard/fluff/wiki/系统设置)
+  * [错误处理](https://github.com/constanze-standard/fluff/wiki/错误处理)
