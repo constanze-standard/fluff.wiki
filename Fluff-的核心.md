@@ -8,10 +8,10 @@ $app(function($who) {
     return $who;
 }, ['who' => 'Alex']);
 ```
-以上是一个基本示例，如你所见，Application 调用了一个闭包（controller），并将 controller 所需的参数通过 Application 的第二个参数以 mapping 的形式传入，并且，mapping 并不关心参数的顺序，只要参数名称相对应即可。闭包的返回值也将作为 `$app` 的返回值返回。
+以上是一个基本示例，如你所见，Application 调用了一个闭包（controller），并将 controller 所需的参数通过 Application 的第二个参数以 mapping 的形式传入，并且，mapping 并不关心参数的顺序，只要参数名称相对应即可。controller 的返回值也将作为 `$app` 的返回值返回。
 
 ## 依赖注入
-Application 支持依赖注入，如果 controller 使用类型提示（type-hint）的形式声明参数，Application 将从 Container 中查询依赖对象并注入实例。
+Application 支持依赖注入，如果 controller 使用类型提示（type-hint）的形式声明参数，Application 将从 controller 中查询依赖对象并注入实例。
 ```php
 use Monolog\Logger;
 
@@ -24,9 +24,9 @@ $app(function(Logger $logger, $who) {
 }, ['who' => 'Alex']);
 ```
 
-## 多种形式的 Controller
-在上面的案例中，我们使用了 Controller 的一种形式：闭包，除此之外，Fluff 也支持多种形式的 Controller，它可以是：闭包、函数名称和数组。我们已经见过了闭包形式的 Controller，下面展示剩余的两种形式：
-- 以函数名称作为 Controller
+## 多种形式的 controller
+在上面的案例中，我们使用了 controller 的一种形式：闭包，除此之外，Fluff 也支持多种形式的 controller，它可以是：闭包、函数名称和数组。我们已经见过了闭包形式的 controller，下面展示剩余的两种形式：
+- 以函数名称作为 controller
 ```php
 function whoImI($who) {
     return $who;
@@ -35,7 +35,7 @@ function whoImI($who) {
 $app('whoImI', ['who' => 'Alex']);
 ```
 
-- 以数组作为 Controller
+- 以数组作为 controller
 ```php
 class UserController
 {
