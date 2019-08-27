@@ -23,3 +23,28 @@ $app(function(Logger $logger, $who) {
     return $who;
 }, ['who' => 'Alex']);
 ```
+
+## 多种形式的 Controller
+在上面的案例中，我们使用了 Controller 的一种形式：闭包，除此之外，Fluff 也支持多种形式的 Controller，它可以是：闭包、函数名称和数组。我们已经见过了闭包形式的 Controller，下面展示剩余的两种形式：
+- 以函数名称作为 Controller
+```php
+function whoImI($who) {
+    return $who;
+}
+
+$app('whoImI', ['who' => 'Alex']);
+```
+
+- 以数组作为 Controller
+```php
+class UserController
+{
+    public function whoImI($who)
+    {
+        return $who;
+    }
+}
+
+$app([UserController::class, 'whoImI'], ['who' => 'Alex']);
+```
+数组形式可以将类方法作为 controller。数组的第一项是类的名称，第二项是方法名称，如果省略第二项，则默认为 `index` 方法。你也可以通过设置项 `default_controller_method` 来修改默认值。
