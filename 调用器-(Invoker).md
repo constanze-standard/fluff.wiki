@@ -55,14 +55,3 @@ class UserService {
 
 $container->set(Logger::class, $invokerProxy->new(UserService::class));
 ```
-
-Invoker 服务是可替换的，通过在容器中定义 `Beige\Invoker\Interfaces\InvokerInterface` 的实例即可。
-```php
-use Beige\Invoker\Interfaces\InvokerInterface;
-
-class CustomInvoker implements InvokerInterface {
-    ...
-}
-
-$container->set(InvokerInterface::class, new CustomInvoker);
-```
