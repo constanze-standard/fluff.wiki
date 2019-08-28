@@ -4,8 +4,6 @@
 use Beige\Psr11\Container;
 use Beige\Psr11\DefinitionCollection;
 use GuzzleHttp\Psr7\Response;
-use Psr\Container\ContainerInterface;
-use Psr\Http\Message\ResponseInterface;
 use ConstanzeStandard\Fluff\Application;
 
 $definitionCollection = new DefinitionCollection();
