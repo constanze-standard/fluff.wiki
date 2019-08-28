@@ -14,6 +14,6 @@
   * [错误处理](https://github.com/constanze-standard/fluff/wiki/错误处理)
 * Cook book
   * [根据当前环境构建 request 对象](https://github.com/constanze-standard/fluff/wiki/根据当前环境构建-request-对象)
-  * [创建 response 服务](https://github.com/constanze-standard/fluff/wiki/创建-response-服务)
+  * [反转 response 的控制权](https://github.com/constanze-standard/fluff/wiki/反转-response-的控制权)
   * [针对 URL 参数的正则表达式过滤器](https://github.com/constanze-standard/fluff/wiki/针对-URL-参数的正则表达式过滤器)
   * [将 Error 转换为 Exception](https://github.com/constanze-standard/fluff/wiki/将-Error-转换为-Exception)
