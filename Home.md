@@ -12,6 +12,7 @@
 * 杂项
   * [系统设置](https://github.com/constanze-standard/fluff/wiki/系统设置)
   * [错误处理](https://github.com/constanze-standard/fluff/wiki/错误处理)
+  * [可替换的组件](https://github.com/constanze-standard/fluff/wiki/可替换的组件)
 * Cook book
   * [根据当前环境构建 request 对象](https://github.com/constanze-standard/fluff/wiki/根据当前环境构建-request-对象)
   * [反转 response 的控制权](https://github.com/constanze-standard/fluff/wiki/反转-response-的控制权)
